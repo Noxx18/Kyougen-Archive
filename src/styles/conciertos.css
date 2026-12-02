@@ -1,0 +1,1290 @@
+/* ESTRUCTURA PRINCIPAL */
+
+
+.conciertos {
+
+	width: 100%;
+	max-width: 1400px;
+	min-width: 0;
+
+	margin: 0 auto;
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 30px;
+
+	animation: conciertos-aparecer 0.6s ease;
+
+}
+
+
+/* PORTADA */
+
+
+.conciertos-portada {
+
+	padding: 65px 25px;
+
+	background: radial-gradient(ellipse at center, #25365b, #141b35, #0b0e18);
+
+	border: 1px solid #303b65;
+	border-radius: 15px;
+
+	text-align: center;
+
+}
+
+
+.conciertos-portada span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+	letter-spacing: 5px;
+
+}
+
+
+.conciertos-portada h2 {
+
+	margin: 20px 0;
+
+	font-size: clamp(30px, 5vw, 65px);
+	letter-spacing: 3px;
+
+	background: linear-gradient(120deg, #d5e9fa, #6499ce, #8584ce);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+
+}
+
+
+.conciertos-portada h3 {
+
+	margin: 0;
+
+	color: #8baaff;
+
+	font-size: 23px;
+	font-weight: normal;
+	letter-spacing: 7px;
+
+}
+
+
+.conciertos-portada p {
+
+	max-width: 750px;
+
+	margin: 25px auto 0;
+
+	color: #b6bfd9;
+
+	font-size: 17px;
+	line-height: 1.8;
+
+}
+
+
+/* ESTADÍSTICAS */
+
+
+.conciertos-estadisticas {
+
+	display: grid;
+
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+
+	gap: 20px;
+
+}
+
+
+.conciertos-estadistica {
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+	justify-content: center;
+
+	gap: 12px;
+
+	padding: 30px 15px;
+
+	background: linear-gradient(145deg, #151b38, #101323);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	transition: transform 0.3s, border-color 0.3s;
+
+}
+
+
+.conciertos-estadistica:hover {
+
+	transform: translateY(-4px);
+
+	border-color: #6499ce;
+
+}
+
+
+.conciertos-estadistica strong {
+
+	color: #8baaff;
+
+	font-size: 40px;
+
+}
+
+
+.conciertos-estadistica span {
+
+	color: #b6bfd9;
+
+	font-size: 14px;
+
+	text-align: center;
+
+}
+
+
+/* TÍTULOS DE SECCIÓN */
+
+
+.conciertos-titulo-seccion {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 12px;
+
+}
+
+
+.conciertos-titulo-seccion span {
+
+	color: #6499ce;
+
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 4px;
+
+}
+
+
+.conciertos-titulo-seccion h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: clamp(23px, 3vw, 32px);
+
+}
+
+
+/* PRÓXIMOS CONCIERTOS */
+
+
+.conciertos-destacados {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 25px;
+
+}
+
+
+.conciertos-proximos-listado {
+
+	display: grid;
+
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+
+	gap: 20px;
+
+}
+
+
+.conciertos-destacado {
+
+	position: relative;
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: flex-start;
+
+	gap: 18px;
+
+	padding: 35px;
+
+	background: linear-gradient(135deg, #202c50, #171d36, #101323);
+
+	border: 1px solid #6499ce;
+	border-radius: 12px;
+
+	overflow: hidden;
+
+	transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+
+.conciertos-destacado:hover {
+
+	transform: translateY(-4px);
+
+	box-shadow: 0 10px 30px #254d8040;
+
+}
+
+
+.conciertos-destacado h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: clamp(25px, 4vw, 36px);
+
+}
+
+
+.conciertos-destacado h4 {
+
+	margin: 0;
+
+	color: #8baaff;
+
+	font-size: 18px;
+	font-weight: normal;
+	letter-spacing: 2px;
+
+}
+
+
+.conciertos-destacado p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.9;
+
+}
+
+
+.conciertos-destacado-datos {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px;
+
+}
+
+
+.conciertos-destacado-datos span {
+
+	padding: 8px 12px;
+
+	background-color: #0b0e1860;
+
+	color: #b6bfd9;
+
+	border: 1px solid #303b65;
+	border-radius: 6px;
+
+	font-size: 12px;
+
+}
+
+
+.conciertos-destacado a {
+
+	margin-top: auto;
+
+	padding: 13px 20px;
+
+	background-color: #254d80;
+
+	color: #ffffff;
+
+	border: 1px solid #6499ce;
+	border-radius: 7px;
+
+	font-size: 14px;
+
+	text-decoration: none;
+
+	transition: background-color 0.3s, transform 0.3s;
+
+}
+
+
+.conciertos-destacado a:hover {
+
+	background-color: #32649e;
+
+	transform: translateY(-2px);
+
+}
+
+
+/* CONTROLES Y FILTROS */
+
+
+.conciertos-controles {
+
+	display: grid;
+
+	grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)) auto;
+
+	align-items: end;
+
+	gap: 18px;
+
+	padding: 25px;
+
+	background-color: #111626;
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.conciertos-control {
+
+	display: flex;
+	flex-direction: column;
+
+	min-width: 0;
+
+	gap: 12px;
+
+}
+
+
+.conciertos-control label {
+
+	color: #8baaff;
+
+	font-size: 13px;
+	font-weight: bold;
+	letter-spacing: 1px;
+
+}
+
+
+.conciertos-control input,
+.conciertos-control select {
+
+	width: 100%;
+	min-width: 0;
+
+	box-sizing: border-box;
+
+	padding: 14px 15px;
+
+	background-color: #0b0e18;
+
+	color: #d5e9fa;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 14px;
+
+	outline: none;
+
+	transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+
+.conciertos-control input::placeholder {
+
+	color: #7885a5;
+
+}
+
+
+.conciertos-control input:focus,
+.conciertos-control select:focus {
+
+	border-color: #6499ce;
+
+	box-shadow: 0 0 15px #6499ce20;
+
+}
+
+
+.conciertos-control select {
+
+	cursor: pointer;
+
+	color-scheme: dark;
+
+}
+
+
+.conciertos-limpiar {
+
+	padding: 14px 20px;
+
+	background-color: #1b2946;
+
+	color: #8baaff;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 14px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, border-color 0.3s;
+
+}
+
+
+.conciertos-limpiar:hover {
+
+	background-color: #254d80;
+
+	color: #ffffff;
+
+	border-color: #6499ce;
+
+}
+
+
+/* RESULTADOS */
+
+
+.conciertos-resultados {
+
+	color: #6499ce;
+
+	font-size: 13px;
+	letter-spacing: 1px;
+
+}
+
+
+/* LISTADO DE CONCIERTOS */
+
+
+.conciertos-listado {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 20px;
+
+}
+
+
+.conciertos-tarjeta {
+
+	background: linear-gradient(145deg, #141a30, #10131f);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	overflow: hidden;
+
+	transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+
+.conciertos-tarjeta:hover {
+
+	border-color: #6499ce;
+
+	box-shadow: 0 8px 25px #254d8020;
+
+}
+
+
+.conciertos-tarjeta-principal {
+
+	display: grid;
+
+	grid-template-columns: 170px minmax(0, 1fr);
+
+	align-items: center;
+
+	gap: 30px;
+
+	padding: 30px;
+
+}
+
+
+/* AÑO DEL EVENTO */
+
+
+.conciertos-anio {
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+	justify-content: center;
+
+	gap: 15px;
+
+	min-height: 170px;
+
+	background: radial-gradient(ellipse at center, #25365b, #141b35, #0b0e18);
+
+	border: 1px solid #303b65;
+	border-radius: 10px;
+
+}
+
+
+.conciertos-anio strong {
+
+	font-size: 43px;
+
+	background: linear-gradient(120deg, #d5e9fa, #6499ce, #8584ce);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+
+}
+
+
+.conciertos-anio span {
+
+	color: #6499ce;
+
+	font-size: 10px;
+	letter-spacing: 4px;
+
+}
+
+
+/* INFORMACIÓN PRINCIPAL */
+
+
+.conciertos-informacion {
+
+	display: flex;
+	flex-direction: column;
+
+	min-width: 0;
+
+	gap: 14px;
+
+}
+
+
+.conciertos-informacion h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: clamp(23px, 3vw, 32px);
+
+	overflow-wrap: anywhere;
+
+}
+
+
+.conciertos-informacion h4 {
+
+	margin: 0;
+
+	color: #6499ce;
+
+	font-size: 17px;
+	font-weight: normal;
+	letter-spacing: 2px;
+
+}
+
+
+.conciertos-informacion p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.8;
+
+}
+
+
+.conciertos-detalles {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px 20px;
+
+	color: #b6bfd9;
+
+	font-size: 13px;
+
+}
+
+
+/* ETIQUETAS */
+
+
+.conciertos-etiquetas {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 8px;
+
+}
+
+
+.conciertos-tipo,
+.conciertos-proximo,
+.conciertos-en-curso,
+.conciertos-finalizado {
+
+	display: inline-block;
+
+	padding: 6px 12px;
+
+	border: 1px solid;
+	border-radius: 5px;
+
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+
+}
+
+
+.conciertos-tipo {
+
+	background-color: #1b2946;
+
+	color: #8baaff;
+
+	border-color: #303b65;
+
+}
+
+
+.conciertos-proximo {
+
+	background-color: #302442;
+
+	color: #bba1e9;
+
+	border-color: #594477;
+
+}
+
+
+.conciertos-en-curso {
+
+	background-color: #17352f;
+
+	color: #79cbb0;
+
+	border-color: #285849;
+
+}
+
+
+.conciertos-finalizado {
+
+	background-color: #252b39;
+
+	color: #a5afc5;
+
+	border-color: #414a60;
+
+}
+
+
+/* BOTONES Y ENLACES */
+
+
+.conciertos-acciones {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	align-items: center;
+
+	gap: 12px;
+
+	margin-top: 5px;
+
+}
+
+
+.conciertos-boton {
+
+	padding: 11px 18px;
+
+	background-color: #254d80;
+
+	color: #ffffff;
+
+	border: 1px solid #6499ce;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 13px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, transform 0.3s;
+
+}
+
+
+.conciertos-boton:hover {
+
+	background-color: #32649e;
+
+	transform: translateY(-2px);
+
+}
+
+
+.conciertos-acciones a {
+
+	padding: 11px 18px;
+
+	background-color: transparent;
+
+	color: #8baaff;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-size: 13px;
+
+	text-decoration: none;
+
+	transition: background-color 0.3s, border-color 0.3s;
+
+}
+
+
+.conciertos-acciones a:hover {
+
+	background-color: #1b2946;
+
+	border-color: #6499ce;
+
+}
+
+
+/* INFORMACIÓN DESPLEGABLE */
+
+
+.conciertos-contenido {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 25px;
+
+	padding: 30px;
+
+	background-color: #0e1322;
+
+	border-top: 1px solid #303b65;
+
+	animation: conciertos-aparecer 0.3s ease;
+
+}
+
+
+/* FICHA TÉCNICA */
+
+
+.conciertos-ficha {
+
+	display: grid;
+
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+
+	gap: 12px;
+
+}
+
+
+.conciertos-ficha-dato {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 10px;
+
+	min-width: 0;
+
+	padding: 18px;
+
+	background-color: #141a2d;
+
+	border: 1px solid #303b65;
+	border-radius: 8px;
+
+}
+
+
+.conciertos-ficha-dato span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+
+}
+
+
+.conciertos-ficha-dato strong {
+
+	color: #d5e9fa;
+
+	font-size: 14px;
+	font-weight: normal;
+	line-height: 1.6;
+
+	overflow-wrap: anywhere;
+
+}
+
+
+/* ARTÍCULOS */
+
+
+.conciertos-articulo {
+
+	padding: 25px;
+
+	background: linear-gradient(145deg, #141a30, #111626);
+
+	border: 1px solid #303b65;
+	border-left: 3px solid #6499ce;
+	border-radius: 8px;
+
+}
+
+
+.conciertos-articulo span {
+
+	color: #6499ce;
+
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 3px;
+
+}
+
+
+.conciertos-articulo h4 {
+
+	margin: 15px 0;
+
+	color: #d5e9fa;
+
+	font-size: 21px;
+
+}
+
+
+.conciertos-articulo p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.9;
+
+}
+
+
+/* AVISOS */
+
+
+.conciertos-aviso {
+
+	padding: 30px;
+
+	background-color: #141a2d;
+
+	border: 1px dashed #303b65;
+	border-radius: 8px;
+
+}
+
+
+.conciertos-aviso h4 {
+
+	margin: 0 0 15px;
+
+	color: #8baaff;
+
+	font-size: 18px;
+
+}
+
+
+.conciertos-aviso p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.8;
+
+}
+
+
+/* BÚSQUEDA SIN RESULTADOS */
+
+
+.conciertos-sin-resultados {
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+
+	gap: 20px;
+
+	padding: 60px 25px;
+
+	background-color: #111626;
+
+	border: 1px dashed #303b65;
+	border-radius: 12px;
+
+	text-align: center;
+
+}
+
+
+.conciertos-sin-resultados h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: 25px;
+
+}
+
+
+.conciertos-sin-resultados p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	line-height: 1.8;
+
+}
+
+
+/* FUENTES Y REFERENCIAS */
+
+
+.conciertos-fuentes {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 15px;
+
+	padding: 25px;
+
+	background-color: #111626;
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.conciertos-fuentes h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: 21px;
+
+}
+
+
+.conciertos-fuentes p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 14px;
+	line-height: 1.8;
+
+}
+
+
+.conciertos-fuentes a {
+
+	color: #6499ce;
+
+	font-size: 14px;
+
+	text-decoration: none;
+
+}
+
+
+.conciertos-fuentes a:hover {
+
+	color: #d5e9fa;
+
+	text-decoration: underline;
+
+}
+
+
+/* ACCESIBILIDAD */
+
+
+.conciertos button:focus-visible,
+.conciertos a:focus-visible {
+
+	outline: 2px solid #8baaff;
+	outline-offset: 4px;
+
+}
+
+
+/* ANIMACIONES */
+
+
+@keyframes conciertos-aparecer {
+
+	from {
+
+		opacity: 0;
+
+		transform: translateY(15px);
+
+	}
+
+	to {
+
+		opacity: 1;
+
+		transform: translateY(0);
+
+	}
+
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+
+@media (max-width: 1100px) {
+
+	.conciertos-controles {
+
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+	}
+
+	.conciertos-limpiar {
+
+		grid-column: 1 / -1;
+
+	}
+
+	.conciertos-ficha {
+
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+	}
+
+}
+
+
+@media (max-width: 750px) {
+
+	.conciertos-portada {
+
+		padding: 40px 20px;
+
+	}
+
+	.conciertos-estadisticas {
+
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+		gap: 15px;
+
+	}
+
+	.conciertos-estadistica strong {
+
+		font-size: 32px;
+
+	}
+
+	.conciertos-tarjeta-principal {
+
+		grid-template-columns: 120px minmax(0, 1fr);
+
+		gap: 20px;
+
+		padding: 20px;
+
+	}
+
+	.conciertos-anio {
+
+		min-height: 130px;
+
+	}
+
+	.conciertos-anio strong {
+
+		font-size: 32px;
+
+	}
+
+	.conciertos-anio span {
+
+		font-size: 9px;
+		letter-spacing: 2px;
+
+	}
+
+	.conciertos-contenido {
+
+		padding: 20px;
+
+	}
+
+}
+
+
+@media (max-width: 500px) {
+
+	.conciertos {
+
+		gap: 25px;
+
+	}
+
+	.conciertos-portada span {
+
+		font-size: 10px;
+		letter-spacing: 3px;
+
+	}
+
+	.conciertos-portada h2 {
+
+		letter-spacing: 1px;
+
+	}
+
+	.conciertos-portada h3 {
+
+		font-size: 17px;
+		letter-spacing: 3px;
+
+	}
+
+	.conciertos-estadistica {
+
+		padding: 20px 10px;
+
+	}
+
+	.conciertos-controles {
+
+		grid-template-columns: 1fr;
+
+		padding: 20px;
+
+	}
+
+	.conciertos-tarjeta-principal {
+
+		grid-template-columns: 1fr;
+
+	}
+
+	.conciertos-anio {
+
+		min-height: 110px;
+
+	}
+
+	.conciertos-ficha {
+
+		grid-template-columns: 1fr;
+
+	}
+
+	.conciertos-destacado {
+
+		padding: 25px;
+
+	}
+
+	.conciertos-articulo {
+
+		padding: 20px;
+
+	}
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+	.conciertos,
+	.conciertos-contenido {
+
+		animation: none;
+
+	}
+
+	.conciertos * {
+
+		transition: none;
+
+	}
+
+}

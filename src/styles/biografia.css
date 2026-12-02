@@ -1,0 +1,684 @@
+/* ESTRUCTURA PRINCIPAL */
+
+
+.biografia {
+
+	width: 100%;
+	max-width: 1400px;
+	min-width: 0;
+
+	margin: 0 auto;
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 40px;
+
+	animation: biografia-aparecer 0.6s ease;
+
+}
+
+
+/* PORTADA */
+
+
+.biografia-portada {
+
+	position: relative;
+
+	display: grid;
+
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+
+	align-items: center;
+
+	min-height: 350px;
+
+	background: radial-gradient(ellipse at center, #25365b, #141b35, #0b0e18);
+
+	border: 1px solid #303b65;
+	border-radius: 15px;
+
+	overflow: hidden;
+
+}
+
+
+/* TEXTO DE LA PORTADA */
+
+
+.biografia-portada-texto {
+
+	position: relative;
+
+	z-index: 2;
+
+	padding: 45px 30px;
+
+	text-align: center;
+
+}
+
+
+.biografia-portada span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+	letter-spacing: 4px;
+
+}
+
+
+.biografia-portada h2 {
+
+	margin: 15px 0;
+
+	font-size: clamp(65px, 8vw, 120px);
+	letter-spacing: 15px;
+
+	background: linear-gradient(120deg, #d5e9fa, #6499ce, #8584ce);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+
+}
+
+
+.biografia-portada h3 {
+
+	margin: 0;
+
+	color: #8baaff;
+
+	font-size: 28px;
+	font-weight: normal;
+	letter-spacing: 12px;
+
+}
+
+
+.biografia-portada p {
+
+	margin-top: 25px;
+
+	color: #b6bfd9;
+
+	font-size: 17px;
+	line-height: 1.7;
+
+}
+
+
+/* IMAGEN DE LA PORTADA */
+
+
+.biografia-portada-imagen {
+
+	position: relative;
+
+	display: flex;
+
+	align-items: center;
+	justify-content: center;
+
+	width: 100%;
+
+	min-width: 0;
+
+	overflow: hidden;
+
+}
+
+
+.biografia-portada-imagen img {
+
+	display: block;
+
+	width: 100%;
+	height: auto;
+
+	object-fit: contain;
+
+}
+
+
+/* DEGRADADO DE LA IMAGEN */
+
+
+.biografia-portada-imagen::after {
+
+	content: '';
+
+	position: absolute;
+
+	inset: 0;
+
+	background: linear-gradient(
+		90deg,
+		#141b35 0%,
+		rgba(20, 27, 53, 0.45) 12%,
+		transparent 35%
+	);
+
+	pointer-events: none;
+
+}
+
+
+/* DISTRIBUCIÓN DEL CONTENIDO */
+
+
+.biografia-contenedor {
+
+	display: grid;
+
+	grid-template-columns: 300px minmax(0, 1fr);
+
+	align-items: start;
+
+	gap: 30px;
+
+}
+
+
+/* FICHA DE INFORMACIÓN */
+
+
+.biografia-ficha {
+
+	padding: 25px;
+
+	background: linear-gradient(145deg, #151b38, #101323);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.biografia-ficha h3 {
+
+	margin: 0 0 25px;
+
+	color: #8baaff;
+
+	font-size: 21px;
+
+}
+
+
+.biografia-dato {
+
+	padding: 15px 0;
+
+	border-bottom: 1px solid #303b65;
+
+}
+
+
+.biografia-dato:last-child {
+
+	border-bottom: none;
+
+}
+
+
+.biografia-dato span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+	font-weight: bold;
+
+}
+
+
+.biografia-dato p {
+
+	margin: 7px 0 0;
+
+	color: #d5e9fa;
+
+	font-size: 15px;
+	line-height: 1.6;
+
+}
+
+
+/* ARTÍCULOS BIOGRÁFICOS */
+
+
+.biografia-contenido {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 25px;
+
+	min-width: 0;
+
+}
+
+
+.biografia-articulo {
+
+	padding: 30px;
+
+	background: linear-gradient(145deg, #141a30, #10131f);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	transition: border-color 0.3s;
+
+}
+
+
+.biografia-articulo:hover {
+
+	border-color: #6499ce;
+
+}
+
+
+.biografia-articulo span {
+
+	color: #6499ce;
+
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 3px;
+
+}
+
+
+.biografia-articulo h3 {
+
+	margin: 15px 0 20px;
+
+	color: #d5e9fa;
+
+	font-size: 27px;
+
+}
+
+
+.biografia-articulo p {
+
+	margin: 15px 0;
+
+	color: #b6bfd9;
+
+	font-size: 16px;
+	line-height: 1.9;
+
+}
+
+
+/* CRONOLOGÍA MUSICAL */
+
+
+.biografia-cronologia {
+
+	padding: 40px;
+
+	background: linear-gradient(145deg, #11172b, #0d101b);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.biografia-cronologia > span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+	letter-spacing: 4px;
+
+}
+
+
+.biografia-cronologia h2 {
+
+	margin: 15px 0;
+
+	color: #8baaff;
+
+	font-size: 35px;
+
+}
+
+
+.biografia-cronologia > p {
+
+	color: #b6bfd9;
+
+	line-height: 1.8;
+
+}
+
+
+.biografia-linea {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 25px;
+
+	margin-top: 40px;
+
+	padding-left: 25px;
+
+	border-left: 2px solid #254d80;
+
+}
+
+
+.biografia-evento {
+
+	position: relative;
+
+	display: grid;
+
+	grid-template-columns: 100px minmax(0, 1fr);
+
+	align-items: start;
+
+	gap: 20px;
+
+}
+
+
+.biografia-evento::before {
+
+	content: '';
+
+	position: absolute;
+
+	left: -32px;
+	top: 18px;
+
+	width: 12px;
+	height: 12px;
+
+	background-color: #6499ce;
+
+	border: 2px solid #101323;
+	border-radius: 50%;
+
+}
+
+
+.biografia-anio {
+
+	padding: 12px;
+
+	background-color: #1b2946;
+	color: #8baaff;
+
+	border: 1px solid #303b65;
+	border-radius: 8px;
+
+	font-size: 23px;
+	font-weight: bold;
+
+	text-align: center;
+
+}
+
+
+.biografia-evento-contenido {
+
+	padding: 20px;
+
+	background-color: #141a2d;
+
+	border: 1px solid #303b65;
+	border-radius: 8px;
+
+}
+
+
+.biografia-evento-contenido h3 {
+
+	margin: 0 0 10px;
+
+	color: #d5e9fa;
+
+	font-size: 20px;
+
+}
+
+
+.biografia-evento-contenido p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.8;
+
+}
+
+
+/* FUENTES Y REFERENCIAS */
+
+
+.biografia-fuentes {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 15px;
+
+	padding: 25px;
+
+	background-color: #111626;
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.biografia-fuentes h3 {
+
+	margin: 0 0 10px;
+
+	color: #d5e9fa;
+
+}
+
+
+.biografia-fuentes a {
+
+	color: #6499ce;
+
+	font-size: 14px;
+
+	text-decoration: none;
+
+}
+
+
+.biografia-fuentes a:hover {
+
+	color: #d5e9fa;
+
+	text-decoration: underline;
+
+}
+
+
+/* ANIMACIÓN */
+
+
+@keyframes biografia-aparecer {
+
+	from {
+
+		opacity: 0;
+
+		transform: translateY(15px);
+
+	}
+
+	to {
+
+		opacity: 1;
+
+		transform: translateY(0);
+
+	}
+
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+
+@media (max-width: 850px) {
+
+	.biografia-contenedor {
+
+		grid-template-columns: 1fr;
+
+	}
+
+	.biografia-ficha {
+
+		width: 100%;
+
+		box-sizing: border-box;
+
+	}
+
+	.biografia-portada {
+
+		grid-template-columns: 1fr;
+
+		min-height: 0;
+
+	}
+
+	.biografia-portada-texto {
+
+		padding: 40px 20px;
+
+	}
+
+	.biografia-portada-imagen::after {
+
+		background: linear-gradient(
+			180deg,
+			#141b35 0%,
+			transparent 25%
+		);
+
+	}
+
+}
+
+
+@media (max-width: 600px) {
+
+	.biografia {
+
+		gap: 25px;
+
+	}
+
+	.biografia-portada-texto {
+
+		padding: 35px 15px;
+
+	}
+
+	.biografia-portada span {
+
+		font-size: 10px;
+		letter-spacing: 2px;
+
+	}
+
+	.biografia-portada h2 {
+
+		font-size: 65px;
+		letter-spacing: 8px;
+
+	}
+
+	.biografia-portada p {
+
+		font-size: 15px;
+
+	}
+
+	.biografia-articulo {
+
+		padding: 20px;
+
+	}
+
+	.biografia-articulo h3 {
+
+		font-size: 22px;
+
+	}
+
+	.biografia-articulo p {
+
+		font-size: 15px;
+
+	}
+
+	.biografia-cronologia {
+
+		padding: 20px;
+
+	}
+
+	.biografia-cronologia h2 {
+
+		font-size: 27px;
+
+	}
+
+	.biografia-evento {
+
+		grid-template-columns: 1fr;
+
+		gap: 10px;
+
+	}
+
+	.biografia-anio {
+
+		width: 80px;
+
+	}
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+	.biografia {
+
+		animation: none;
+
+	}
+
+	.biografia-articulo {
+
+		transition: none;
+
+	}
+
+}

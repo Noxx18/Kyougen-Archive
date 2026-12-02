@@ -1,0 +1,872 @@
+/* ESTRUCTURA PRINCIPAL */
+
+
+.discografia {
+
+	width: 100%;
+	max-width: 1400px;
+	min-width: 0;
+
+	margin: 0 auto;
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 35px;
+
+	animation: discografia-aparecer 0.6s ease;
+
+}
+
+
+/* PORTADA */
+
+
+.discografia-portada {
+
+	padding: 65px 25px;
+
+	background: radial-gradient(ellipse at center, #25365b, #141b35, #0b0e18);
+
+	border: 1px solid #303b65;
+	border-radius: 15px;
+
+	text-align: center;
+
+}
+
+
+.discografia-portada span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+	letter-spacing: 5px;
+
+}
+
+
+.discografia-portada h2 {
+
+	margin: 20px 0;
+
+	font-size: clamp(35px, 6vw, 75px);
+	letter-spacing: 4px;
+
+	background: linear-gradient(120deg, #d5e9fa, #6499ce, #8584ce);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+
+}
+
+
+.discografia-portada h3 {
+
+	margin: 0;
+
+	color: #8baaff;
+
+	font-size: 23px;
+	font-weight: normal;
+	letter-spacing: 7px;
+
+}
+
+
+.discografia-portada p {
+
+	margin: 25px auto 0;
+
+	max-width: 750px;
+
+	color: #b6bfd9;
+
+	font-size: 17px;
+	line-height: 1.8;
+
+}
+
+
+/* ESTADÍSTICAS */
+
+
+.discografia-estadisticas {
+
+	display: grid;
+
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+
+	gap: 20px;
+
+}
+
+
+.discografia-estadistica {
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+	justify-content: center;
+
+	gap: 12px;
+
+	padding: 30px 15px;
+
+	background: linear-gradient(145deg, #151b38, #101323);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	transition: border-color 0.3s, transform 0.3s;
+
+}
+
+
+.discografia-estadistica:hover {
+
+	transform: translateY(-4px);
+
+	border-color: #6499ce;
+
+}
+
+
+.discografia-estadistica strong {
+
+	color: #8baaff;
+
+	font-size: 40px;
+
+}
+
+
+.discografia-estadistica span {
+
+	color: #b6bfd9;
+
+	font-size: 14px;
+
+	text-align: center;
+
+}
+
+
+/* FILTROS */
+
+
+.discografia-filtros {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	justify-content: center;
+
+	gap: 12px;
+
+}
+
+
+.discografia-filtros button {
+
+	padding: 12px 20px;
+
+	background-color: #141a2d;
+	color: #b6bfd9;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 14px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+
+}
+
+
+.discografia-filtros button:hover {
+
+	background-color: #1b2946;
+	color: #d5e9fa;
+
+	border-color: #6499ce;
+
+}
+
+
+.discografia-filtros .filtro-activo {
+
+	background-color: #254d80;
+	color: #ffffff;
+
+	border-color: #6499ce;
+
+}
+
+
+/* RESULTADOS */
+
+
+.discografia-resultados {
+
+	color: #6499ce;
+
+	font-size: 13px;
+	letter-spacing: 1px;
+
+}
+
+
+/* CONTENEDOR DE ÁLBUMES */
+
+
+.discografia-albumes {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 25px;
+
+}
+
+
+.discografia-album {
+
+	background: linear-gradient(145deg, #141a30, #10131f);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	overflow: hidden;
+
+	transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+
+.discografia-album:hover {
+
+	border-color: #6499ce;
+
+	box-shadow: 0 8px 30px #254d8026;
+
+}
+
+
+.discografia-album-principal {
+
+	display: grid;
+
+	grid-template-columns: 280px minmax(0, 1fr);
+
+	align-items: center;
+
+	gap: 35px;
+
+	padding: 30px;
+
+}
+
+
+/* PORTADAS DE LOS ÁLBUMES */
+
+
+.discografia-imagen {
+
+	width: 100%;
+
+	aspect-ratio: 1 / 1;
+
+	display: flex;
+
+	align-items: center;
+	justify-content: center;
+
+	background-color: #0b0e18;
+
+	border: 1px solid #303b65;
+	border-radius: 10px;
+
+	overflow: hidden;
+
+}
+
+
+.discografia-imagen img {
+
+	display: block;
+
+	width: 100%;
+	height: 100%;
+
+	object-fit: contain;
+
+	transition: transform 0.4s ease;
+
+}
+
+
+.discografia-imagen:hover img {
+
+	transform: scale(1.04);
+
+}
+
+
+/* INFORMACIÓN DEL ÁLBUM */
+
+
+.discografia-informacion {
+
+	display: flex;
+	flex-direction: column;
+
+	min-width: 0;
+
+	gap: 15px;
+
+}
+
+
+.discografia-etiquetas {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px;
+
+}
+
+
+.discografia-etiquetas span {
+
+	padding: 6px 12px;
+
+	border: 1px solid;
+	border-radius: 5px;
+
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 1px;
+
+}
+
+
+.discografia-tipo {
+
+	background-color: #1b2946;
+	color: #8baaff;
+
+	border-color: #303b65 !important;
+
+}
+
+
+.album-publicado {
+
+	background-color: #17352f;
+	color: #79cbb0;
+
+	border-color: #285849 !important;
+
+}
+
+
+.album-proximo {
+
+	background-color: #352d1b;
+	color: #e0bd75;
+
+	border-color: #66512c !important;
+
+}
+
+
+.discografia-informacion h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: clamp(25px, 3vw, 38px);
+
+	overflow-wrap: anywhere;
+
+}
+
+
+.discografia-informacion h4 {
+
+	margin: 0;
+
+	color: #6499ce;
+
+	font-size: 19px;
+	font-weight: normal;
+	letter-spacing: 3px;
+
+}
+
+
+.discografia-detalles {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px 20px;
+
+	color: #8baaff;
+
+	font-size: 13px;
+
+}
+
+
+.discografia-informacion p {
+
+	margin: 5px 0;
+
+	color: #b6bfd9;
+
+	font-size: 16px;
+	line-height: 1.9;
+
+}
+
+
+/* BOTONES Y PLATAFORMAS */
+
+
+.discografia-acciones {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	align-items: center;
+
+	gap: 15px;
+
+	margin-top: 10px;
+
+}
+
+
+.discografia-boton {
+
+	padding: 12px 20px;
+
+	background-color: #254d80;
+	color: #ffffff;
+
+	border: 1px solid #6499ce;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 14px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, transform 0.3s;
+
+}
+
+
+.discografia-boton:hover {
+
+	background-color: #32649e;
+
+	transform: translateY(-2px);
+
+}
+
+
+.discografia-plataformas {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px;
+
+}
+
+
+.discografia-plataformas a {
+
+	padding: 11px 17px;
+
+	background-color: transparent;
+	color: #8baaff;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-size: 13px;
+
+	text-decoration: none;
+
+	transition: background-color 0.3s, border-color 0.3s;
+
+}
+
+
+.discografia-plataformas a:hover {
+
+	background-color: #1b2946;
+
+	border-color: #6499ce;
+
+}
+
+
+/* LISTA DE CANCIONES */
+
+
+.discografia-canciones {
+
+	padding: 30px;
+
+	background-color: #0e1322;
+
+	border-top: 1px solid #303b65;
+
+	animation: discografia-aparecer 0.3s ease;
+
+}
+
+
+.discografia-canciones > span {
+
+	color: #6499ce;
+
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 3px;
+
+}
+
+
+.discografia-canciones h4 {
+
+	margin: 15px 0 25px;
+
+	color: #d5e9fa;
+
+	font-size: 25px;
+
+}
+
+
+.discografia-lista {
+
+	display: grid;
+
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+
+	gap: 10px;
+
+}
+
+
+.discografia-cancion {
+
+	display: flex;
+
+	align-items: center;
+
+	gap: 15px;
+
+	min-width: 0;
+
+	padding: 15px;
+
+	background-color: #141a2d;
+
+	border: 1px solid #242e4d;
+	border-radius: 7px;
+
+	transition: background-color 0.3s, border-color 0.3s;
+
+}
+
+
+.discografia-cancion:hover {
+
+	background-color: #1b2946;
+
+	border-color: #6499ce;
+
+}
+
+
+.discografia-numero {
+
+	min-width: 25px;
+
+	color: #6499ce;
+
+	font-size: 13px;
+	font-weight: bold;
+
+}
+
+
+.discografia-cancion p {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: 14px;
+	line-height: 1.6;
+
+	overflow-wrap: anywhere;
+
+}
+
+
+.discografia-pendiente {
+
+	padding: 20px;
+
+	background-color: #141a2d;
+	color: #b6bfd9;
+
+	border: 1px dashed #303b65;
+	border-radius: 8px;
+
+	font-size: 15px;
+
+	text-align: center;
+
+}
+
+
+/* FUENTES Y REFERENCIAS */
+
+
+.discografia-fuentes {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 15px;
+
+	padding: 25px;
+
+	background-color: #111626;
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.discografia-fuentes h3 {
+
+	margin: 0 0 10px;
+
+	color: #d5e9fa;
+
+}
+
+
+.discografia-fuentes a {
+
+	color: #6499ce;
+
+	font-size: 14px;
+
+	text-decoration: none;
+
+}
+
+
+.discografia-fuentes a:hover {
+
+	color: #d5e9fa;
+
+	text-decoration: underline;
+
+}
+
+
+/* ACCESIBILIDAD */
+
+
+.discografia button:focus-visible,
+.discografia a:focus-visible {
+
+	outline: 2px solid #8baaff;
+	outline-offset: 4px;
+
+}
+
+
+/* ANIMACIONES */
+
+
+@keyframes discografia-aparecer {
+
+	from {
+
+		opacity: 0;
+
+		transform: translateY(15px);
+
+	}
+
+	to {
+
+		opacity: 1;
+
+		transform: translateY(0);
+
+	}
+
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+
+@media (max-width: 1000px) {
+
+	.discografia-album-principal {
+
+		grid-template-columns: 220px minmax(0, 1fr);
+
+		gap: 25px;
+
+	}
+
+}
+
+
+@media (max-width: 750px) {
+
+	.discografia-album-principal {
+
+		grid-template-columns: 1fr;
+
+		padding: 25px;
+
+	}
+
+	.discografia-imagen {
+
+		max-width: 320px;
+
+		margin: 0 auto;
+
+		box-sizing: border-box;
+
+	}
+
+	.discografia-lista {
+
+		grid-template-columns: 1fr;
+
+	}
+
+	.discografia-portada {
+
+		padding: 40px 20px;
+
+	}
+
+	.discografia-estadistica strong {
+
+		font-size: 30px;
+
+	}
+
+}
+
+
+@media (max-width: 500px) {
+
+	.discografia {
+
+		gap: 25px;
+
+	}
+
+	.discografia-estadisticas {
+
+		grid-template-columns: 1fr;
+
+		gap: 12px;
+
+	}
+
+	.discografia-estadistica {
+
+		padding: 20px;
+
+	}
+
+	.discografia-portada span {
+
+		font-size: 10px;
+		letter-spacing: 3px;
+
+	}
+
+	.discografia-portada h2 {
+
+		letter-spacing: 1px;
+
+	}
+
+	.discografia-portada h3 {
+
+		font-size: 17px;
+		letter-spacing: 3px;
+
+	}
+
+	.discografia-album-principal {
+
+		padding: 20px;
+
+	}
+
+	.discografia-canciones {
+
+		padding: 20px;
+
+	}
+
+	.discografia-filtros button {
+
+		padding: 10px 14px;
+
+		font-size: 12px;
+
+	}
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+	.discografia,
+	.discografia-canciones {
+
+		animation: none;
+
+	}
+
+	.discografia * {
+
+		transition: none;
+
+	}
+
+}

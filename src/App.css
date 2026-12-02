@@ -1,0 +1,98 @@
+.kyougen {
+
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+}
+
+.header {
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 5%;
+
+  background-color: #101b35;
+
+  border-bottom: 1px solid #2459d3;
+
+}
+
+.header h1 {
+
+  color: #8baaff;
+
+  font-size: 25px;
+  letter-spacing: 2px;
+
+}
+
+.navegacion {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+
+}
+
+.navegacion button {
+  background: transparent;
+
+  border: none;
+
+  color: #f0f3ff;
+
+  padding: 10px 15px;
+
+  font-size: 15px;
+
+  transition: 0.3s;
+
+}
+
+.navegacion button:hover {
+
+  color: #8baaff;
+
+  background-color: #1c2c50;
+
+  border-radius: 6px;
+
+
+}
+
+.contenido {
+  flex: 1;
+  padding: 60px 5%;
+
+}
+
+
+.footer {
+
+  padding: 25px;
+
+  background-color: #101b35;
+
+  border-top: 1px solid #2459d3;
+
+  text-align: center;
+
+  color: #b6bfd9;
+
+  font-size: 14px;
+
+}
+
+.navegacion button.activo {
+
+  color: #8baaff;
+
+  background-color: #1c2c50;
+
+  border-radius: 6px;
+
+}

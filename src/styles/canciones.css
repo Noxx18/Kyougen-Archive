@@ -1,0 +1,1181 @@
+/* ESTRUCTURA PRINCIPAL */
+
+
+.canciones {
+
+	width: 100%;
+	max-width: 1400px;
+	min-width: 0;
+
+	margin: 0 auto;
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 30px;
+
+	animation: canciones-aparecer 0.6s ease;
+
+}
+
+
+/* PORTADA */
+
+
+.canciones-portada {
+
+	padding: 65px 25px;
+
+	background: radial-gradient(ellipse at center, #25365b, #141b35, #0b0e18);
+
+	border: 1px solid #303b65;
+	border-radius: 15px;
+
+	text-align: center;
+
+}
+
+
+.canciones-portada span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+	letter-spacing: 5px;
+
+}
+
+
+.canciones-portada h2 {
+
+	margin: 20px 0;
+
+	font-size: clamp(30px, 5vw, 65px);
+	letter-spacing: 3px;
+
+	background: linear-gradient(120deg, #d5e9fa, #6499ce, #8584ce);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+
+}
+
+
+.canciones-portada h3 {
+
+	margin: 0;
+
+	color: #8baaff;
+
+	font-size: 23px;
+	font-weight: normal;
+	letter-spacing: 7px;
+
+}
+
+
+.canciones-portada p {
+
+	max-width: 750px;
+
+	margin: 25px auto 0;
+
+	color: #b6bfd9;
+
+	font-size: 17px;
+	line-height: 1.8;
+
+}
+
+
+/* ESTADÍSTICAS */
+
+
+.canciones-estadisticas {
+
+	display: grid;
+
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+
+	gap: 20px;
+
+}
+
+
+.canciones-estadistica {
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+	justify-content: center;
+
+	gap: 12px;
+
+	padding: 30px 15px;
+
+	background: linear-gradient(145deg, #151b38, #101323);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	transition: transform 0.3s, border-color 0.3s;
+
+}
+
+
+.canciones-estadistica:hover {
+
+	transform: translateY(-4px);
+
+	border-color: #6499ce;
+
+}
+
+
+.canciones-estadistica strong {
+
+	color: #8baaff;
+
+	font-size: 40px;
+
+}
+
+
+.canciones-estadistica span {
+
+	color: #b6bfd9;
+
+	font-size: 14px;
+
+	text-align: center;
+
+}
+
+
+/* CONTROLES DE BÚSQUEDA */
+
+
+.canciones-controles {
+
+	display: grid;
+
+	grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+
+	align-items: end;
+
+	gap: 20px;
+
+	padding: 25px;
+
+	background-color: #111626;
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.canciones-buscador,
+.canciones-orden {
+
+	display: flex;
+	flex-direction: column;
+
+	min-width: 0;
+
+	gap: 12px;
+
+}
+
+
+.canciones-controles label {
+
+	color: #8baaff;
+
+	font-size: 13px;
+	font-weight: bold;
+	letter-spacing: 1px;
+
+}
+
+
+.canciones-controles input,
+.canciones-controles select {
+
+	width: 100%;
+	min-width: 0;
+
+	box-sizing: border-box;
+
+	padding: 14px 15px;
+
+	background-color: #0b0e18;
+	color: #d5e9fa;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 14px;
+
+	outline: none;
+
+	transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+
+.canciones-controles input::placeholder {
+
+	color: #7885a5;
+
+}
+
+
+.canciones-controles input:focus,
+.canciones-controles select:focus {
+
+	border-color: #6499ce;
+
+	box-shadow: 0 0 15px #6499ce20;
+
+}
+
+
+.canciones-controles select {
+
+	cursor: pointer;
+
+	color-scheme: dark;
+
+}
+
+
+.canciones-limpiar {
+
+	padding: 14px 20px;
+
+	background-color: #1b2946;
+	color: #8baaff;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 14px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, border-color 0.3s;
+
+}
+
+
+.canciones-limpiar:hover {
+
+	background-color: #254d80;
+	color: #ffffff;
+
+	border-color: #6499ce;
+
+}
+
+
+/* FILTROS POR ÁLBUM */
+
+
+.canciones-filtros {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	justify-content: center;
+
+	gap: 12px;
+
+}
+
+
+.canciones-filtros button {
+
+	padding: 12px 18px;
+
+	background-color: #141a2d;
+	color: #b6bfd9;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 13px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+
+}
+
+
+.canciones-filtros button:hover {
+
+	background-color: #1b2946;
+	color: #d5e9fa;
+
+	border-color: #6499ce;
+
+}
+
+
+.canciones-filtros .canciones-filtro-activo {
+
+	background-color: #254d80;
+	color: #ffffff;
+
+	border-color: #6499ce;
+
+}
+
+
+/* RESULTADOS */
+
+
+.canciones-resultados {
+
+	color: #6499ce;
+
+	font-size: 13px;
+	letter-spacing: 1px;
+
+}
+
+
+/* LISTADO PRINCIPAL */
+
+
+.canciones-listado {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 18px;
+
+}
+
+
+.canciones-tarjeta {
+
+	background: linear-gradient(145deg, #141a30, #10131f);
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+	overflow: hidden;
+
+	transition: border-color 0.3s, box-shadow 0.3s;
+
+}
+
+
+.canciones-tarjeta:hover {
+
+	border-color: #6499ce;
+
+	box-shadow: 0 8px 25px #254d8020;
+
+}
+
+
+.canciones-tarjeta-principal {
+
+	display: grid;
+
+	grid-template-columns: 150px minmax(0, 1fr);
+
+	align-items: center;
+
+	gap: 25px;
+
+	padding: 25px;
+
+}
+
+
+/* IMÁGENES */
+
+
+.canciones-imagen {
+
+	width: 100%;
+
+	aspect-ratio: 1 / 1;
+
+	display: flex;
+
+	align-items: center;
+	justify-content: center;
+
+	background-color: #0b0e18;
+
+	border: 1px solid #303b65;
+	border-radius: 9px;
+
+	box-sizing: border-box;
+
+	overflow: hidden;
+
+}
+
+
+.canciones-imagen img {
+
+	display: block;
+
+	width: 100%;
+	height: 100%;
+
+	object-fit: contain;
+
+	transition: transform 0.4s ease;
+
+}
+
+
+.canciones-imagen:hover img {
+
+	transform: scale(1.05);
+
+}
+
+
+/* INFORMACIÓN PRINCIPAL */
+
+
+.canciones-informacion {
+
+	display: flex;
+	flex-direction: column;
+
+	min-width: 0;
+
+	gap: 12px;
+
+}
+
+
+.canciones-informacion h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: clamp(22px, 3vw, 30px);
+
+	overflow-wrap: anywhere;
+
+}
+
+
+.canciones-informacion h4 {
+
+	margin: 0;
+
+	color: #6499ce;
+
+	font-size: 17px;
+	font-weight: normal;
+	letter-spacing: 2px;
+
+}
+
+
+.canciones-detalles {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px 20px;
+
+	color: #b6bfd9;
+
+	font-size: 13px;
+
+}
+
+
+/* ETIQUETAS */
+
+
+.canciones-etiquetas {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 8px;
+
+}
+
+
+.canciones-etiquetas span {
+
+	padding: 5px 10px;
+
+	border: 1px solid;
+	border-radius: 5px;
+
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1px;
+
+}
+
+
+.canciones-etiqueta-album {
+
+	background-color: #1b2946;
+	color: #8baaff;
+
+	border-color: #303b65 !important;
+
+}
+
+
+.canciones-documentada {
+
+	background-color: #17352f;
+	color: #79cbb0;
+
+	border-color: #285849 !important;
+
+}
+
+
+.canciones-pendiente {
+
+	background-color: #352d1b;
+	color: #e0bd75;
+
+	border-color: #66512c !important;
+
+}
+
+
+.canciones-proxima {
+
+	background-color: #302442;
+	color: #bba1e9;
+
+	border-color: #594477 !important;
+
+}
+
+
+/* BOTONES Y PLATAFORMAS */
+
+
+.canciones-acciones {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	align-items: center;
+
+	gap: 12px;
+
+	margin-top: 5px;
+
+}
+
+
+.canciones-boton {
+
+	padding: 11px 18px;
+
+	background-color: #254d80;
+	color: #ffffff;
+
+	border: 1px solid #6499ce;
+	border-radius: 7px;
+
+	font-family: inherit;
+	font-size: 13px;
+
+	cursor: pointer;
+
+	transition: background-color 0.3s, transform 0.3s;
+
+}
+
+
+.canciones-boton:hover {
+
+	background-color: #32649e;
+
+	transform: translateY(-2px);
+
+}
+
+
+.canciones-plataformas {
+
+	display: flex;
+	flex-wrap: wrap;
+
+	gap: 10px;
+
+}
+
+
+.canciones-plataformas a {
+
+	padding: 10px 16px;
+
+	background-color: transparent;
+	color: #8baaff;
+
+	border: 1px solid #303b65;
+	border-radius: 7px;
+
+	font-size: 13px;
+
+	text-decoration: none;
+
+	transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+
+}
+
+
+.canciones-plataformas a:hover {
+
+	background-color: #1b2946;
+
+	border-color: #6499ce;
+
+}
+
+
+.canciones-plataformas a[href*="spotify"]:hover {
+
+	background-color: #17352f;
+	color: #79cbb0;
+
+	border-color: #285849;
+
+}
+
+
+.canciones-plataformas a[href*="youtube"]:hover {
+
+	background-color: #392027;
+	color: #ff9292;
+
+	border-color: #753a45;
+
+}
+
+
+/* CONTENIDO DESPLEGABLE */
+
+
+.canciones-contenido {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 25px;
+
+	padding: 30px;
+
+	background-color: #0e1322;
+
+	border-top: 1px solid #303b65;
+
+	animation: canciones-aparecer 0.3s ease;
+
+}
+
+
+.canciones-contenido-titulo span {
+
+	color: #6499ce;
+
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 3px;
+
+}
+
+
+.canciones-contenido-titulo h3 {
+
+	margin: 12px 0 0;
+
+	color: #d5e9fa;
+
+	font-size: 26px;
+
+}
+
+
+/* FICHA TÉCNICA */
+
+
+.canciones-ficha {
+
+	display: grid;
+
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+
+	gap: 12px;
+
+}
+
+
+.canciones-ficha-dato {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 10px;
+
+	min-width: 0;
+
+	padding: 18px;
+
+	background-color: #141a2d;
+
+	border: 1px solid #303b65;
+	border-radius: 8px;
+
+}
+
+
+.canciones-ficha-dato span {
+
+	color: #6499ce;
+
+	font-size: 12px;
+
+}
+
+
+.canciones-ficha-dato strong {
+
+	color: #d5e9fa;
+
+	font-size: 14px;
+	font-weight: normal;
+	line-height: 1.6;
+
+	overflow-wrap: anywhere;
+
+}
+
+
+/* ARTÍCULOS DE LA ENCICLOPEDIA */
+
+
+.canciones-articulos {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 20px;
+
+}
+
+
+.canciones-articulo {
+
+	padding: 25px;
+
+	background: linear-gradient(145deg, #141a30, #111626);
+
+	border: 1px solid #303b65;
+	border-left: 3px solid #6499ce;
+	border-radius: 8px;
+
+}
+
+
+.canciones-articulo span {
+
+	color: #6499ce;
+
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 3px;
+
+}
+
+
+.canciones-articulo h4 {
+
+	margin: 15px 0;
+
+	color: #d5e9fa;
+
+	font-size: 21px;
+
+}
+
+
+.canciones-articulo p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.9;
+
+}
+
+
+/* DOCUMENTACIÓN PENDIENTE */
+
+
+.canciones-aviso {
+
+	padding: 25px;
+
+	background-color: #141a2d;
+
+	border: 1px dashed #303b65;
+	border-radius: 8px;
+
+}
+
+
+.canciones-aviso h4 {
+
+	margin: 0 0 15px;
+
+	color: #8baaff;
+
+	font-size: 18px;
+
+}
+
+
+.canciones-aviso p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 15px;
+	line-height: 1.8;
+
+}
+
+
+/* BÚSQUEDA SIN RESULTADOS */
+
+
+.canciones-sin-resultados {
+
+	display: flex;
+	flex-direction: column;
+
+	align-items: center;
+
+	gap: 20px;
+
+	padding: 60px 25px;
+
+	background-color: #111626;
+
+	border: 1px dashed #303b65;
+	border-radius: 12px;
+
+	text-align: center;
+
+}
+
+
+.canciones-sin-resultados h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: 25px;
+
+}
+
+
+.canciones-sin-resultados p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	line-height: 1.8;
+
+}
+
+
+/* FUENTES Y REFERENCIAS */
+
+
+.canciones-fuentes {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 15px;
+
+	padding: 25px;
+
+	background-color: #111626;
+
+	border: 1px solid #303b65;
+	border-radius: 12px;
+
+}
+
+
+.canciones-fuentes h3 {
+
+	margin: 0;
+
+	color: #d5e9fa;
+
+	font-size: 21px;
+
+}
+
+
+.canciones-fuentes p {
+
+	margin: 0;
+
+	color: #b6bfd9;
+
+	font-size: 14px;
+	line-height: 1.8;
+
+}
+
+
+.canciones-fuentes a {
+
+	color: #6499ce;
+
+	font-size: 14px;
+
+	text-decoration: none;
+
+}
+
+
+.canciones-fuentes a:hover {
+
+	color: #d5e9fa;
+
+	text-decoration: underline;
+
+}
+
+
+/* ACCESIBILIDAD */
+
+
+.canciones button:focus-visible,
+.canciones a:focus-visible {
+
+	outline: 2px solid #8baaff;
+	outline-offset: 4px;
+
+}
+
+
+/* ANIMACIONES */
+
+
+@keyframes canciones-aparecer {
+
+	from {
+
+		opacity: 0;
+
+		transform: translateY(15px);
+
+	}
+
+	to {
+
+		opacity: 1;
+
+		transform: translateY(0);
+
+	}
+
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+
+@media (max-width: 1000px) {
+
+	.canciones-ficha {
+
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+	}
+
+	.canciones-controles {
+
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+
+	}
+
+	.canciones-limpiar {
+
+		grid-column: 1 / -1;
+
+	}
+
+}
+
+
+@media (max-width: 750px) {
+
+	.canciones-portada {
+
+		padding: 40px 20px;
+
+	}
+
+	.canciones-tarjeta-principal {
+
+		grid-template-columns: 110px minmax(0, 1fr);
+
+		gap: 20px;
+
+		padding: 20px;
+
+	}
+
+	.canciones-estadistica strong {
+
+		font-size: 30px;
+
+	}
+
+	.canciones-contenido {
+
+		padding: 20px;
+
+	}
+
+}
+
+
+@media (max-width: 500px) {
+
+	.canciones {
+
+		gap: 25px;
+
+	}
+
+	.canciones-portada span {
+
+		font-size: 10px;
+		letter-spacing: 3px;
+
+	}
+
+	.canciones-portada h2 {
+
+		letter-spacing: 1px;
+
+	}
+
+	.canciones-portada h3 {
+
+		font-size: 17px;
+		letter-spacing: 3px;
+
+	}
+
+	.canciones-estadisticas {
+
+		grid-template-columns: 1fr;
+
+		gap: 12px;
+
+	}
+
+	.canciones-estadistica {
+
+		padding: 20px;
+
+	}
+
+	.canciones-controles {
+
+		grid-template-columns: 1fr;
+
+		padding: 20px;
+
+	}
+
+	.canciones-tarjeta-principal {
+
+		grid-template-columns: 1fr;
+
+	}
+
+	.canciones-imagen {
+
+		max-width: 180px;
+
+		margin: 0 auto;
+
+	}
+
+	.canciones-ficha {
+
+		grid-template-columns: 1fr;
+
+	}
+
+	.canciones-articulo {
+
+		padding: 20px;
+
+	}
+
+	.canciones-filtros button {
+
+		padding: 10px 12px;
+
+		font-size: 12px;
+
+	}
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+	.canciones,
+	.canciones-contenido {
+
+		animation: none;
+
+	}
+
+	.canciones * {
+
+		transition: none;
+
+	}
+
+}
